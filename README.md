@@ -22,7 +22,7 @@ An intelligent machine learning system that detects fraudulent emails with **99%
 
 Try it live: [Email Fraud Detector Web App](http://localhost:8501) (when running locally)
 
-![Demo Screenshot](demo.png) <!-- Add a screenshot of your Streamlit app -->
+![Demo Screenshot](Screenshot 2025-11-23 142642.png) <!-- Add a screenshot of your Streamlit app -->
 
 ## 🚀 Quick Start
 
@@ -150,5 +150,6 @@ Distributed under the MIT License. See `LICENSE` for more information.
 **Star this repo** ⭐ if you found it helpful!
 
 **Have questions?** Open an issue or reach out!
+
 
 *Stay safe from email scams!* 🛡️📧
